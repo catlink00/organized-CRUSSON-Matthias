@@ -1,0 +1,17 @@
+../my/src/my_compute_power_rec.c
+../my/src/my_compute_square_root.c
+../my/src/my_getnbr.c
+../my/src/my_isneg.c
+../my/src/my_putchar.c
+../my/src/my_put_nbr.c
+../my/src/my_putstr.c
+../my/src/my_sort_int_array.c
+../my/src/my_strcat.c
+../my/src/my_strcmp.c
+../my/src/my_strlen.c
+../my/src/my_strncat.c
+../my/src/my_strncpy.c
+../my/src/my_strcpy.c
+../my/src/my_swap.c
+../my/src/my_str_to_word_array.c
+../my/src/my_strdup.c

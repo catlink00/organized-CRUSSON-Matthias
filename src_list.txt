@@ -1,0 +1,6 @@
+src/main.c
+src/disp.c
+src/add.c
+src/del.c
+src/cmp_nodes.c
+src/sort.c
