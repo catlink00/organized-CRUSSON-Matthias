@@ -38,7 +38,8 @@ linked_list_t *add_obj(params_t *param, char *type, char *name)
     if (obj->next != NULL){
         obj->previous = obj->next->previous;
         obj->next->previous = obj;
-    }
+    } else
+        obj->previous = NULL;
     return obj;
 }
 
